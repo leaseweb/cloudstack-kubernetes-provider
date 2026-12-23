@@ -1,6 +1,21 @@
 Apache CloudStack Kubernetes Provider Changelog
 ====
 
+v1.11.2 (2026-12-23)
+---
+
+### Dependencies
+
+- Updated K8s deps to v0.36.8
+- Bump azure/setup-helm from 5.0.1 to 5.1.0
+- Bump helm/kind-action from 1.15.1 to 1.15.2
+- Bump helm/chart-releaser-action from 1.7.0 to 1.9.0
+
+### Maintenance
+
+- Skip the PR check and release workflow for chart-only changes
+- Bump Helm chart to v1.9.1 for CCM release v1.11.1
+
 v1.11.1 (2026-10-27)
 ---
 
